@@ -1,0 +1,48 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.6;
+  color: #c37575;
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+  background-color: #ffcab1;
+}
+
+h1 {
+  font-size: 2.25rem;
+  line-height: 1.2;
+  margin: 0 0 0.5rem;
+  color: #6b3f1d;
+  border-bottom: 2px solid #e7d8c4;
+  padding-bottom: 0.25rem;
+  text-align: center;
+}
+
+h2 {
+  font-size: 1.25rem;
+  line-height: 1.2;
+  margin: 0 0 0.5rem;
+  color: #6b3f1d;
+  border-bottom: 2px solid #e7d8c4;
+  padding-bottom: 0.25rem;
+  text-align: center;
+}
+
+header p {
+  font-size: 1.05rem;
+  color: #c37575;
+}
+
+.add-to-cart {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.add-to-cart:hover {
+  background-color: #c37575;
+}
